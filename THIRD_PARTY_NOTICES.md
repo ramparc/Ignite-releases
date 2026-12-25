@@ -1,9 +1,15 @@
 # Third-party notices
 
-Ignite's background helper (the watchdog script, its watch for the car's power-on message,
-the helper's alive ping, starting it over the car's own debugging connection, and the
-notification-access revive after a full restart) is based on code from **Nag Killer** by
-jasoisjaso: https://github.com/jasoisjaso/byd-nag-killer
+Parts of Ignite are based on code from **Nag Killer** by jasoisjaso
+(https://github.com/jasoisjaso/byd-nag-killer):
+
+- the background helper: the watchdog script (`ignite_watchdog.sh`), its watch for the car's
+  power-on message, the helper's alive ping (`HelperPing`), starting it over the car's own
+  debugging connection (`AdbSetup`) and the notification-access revive after a full restart
+  (`ReviveListener`);
+- the car's own debugging connection (`AdbLocal`);
+- reading the car's service codes (`DexConsts`);
+- opening apps in split screen (`GhostLeftActivity`, `GhostRightActivity`, `AppOpener`).
 
 That code was used from Nag Killer releases published under the MIT licence (every
 release up to 24 Dec 2026). Its notice:
