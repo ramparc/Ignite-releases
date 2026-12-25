@@ -148,6 +148,9 @@ seconds and comes back with your settings.
 
 ## Thanks
 
+- **jasoisjaso**, developer of [Nag Killer](https://github.com/jasoisjaso/byd-nag-killer):
+  his app is what inspired Ignite, and Ignite's background helper, which keeps it running
+  after the car stops it and brings it back after a restart, was his idea.
 - **fangkampanat** for the [Google Maps Automotive patches](https://github.com/fangkampanat/google-maps-automotive-patches), which bring Google Maps
   for cars (Maps Car) to BYD head units: it's the map Ignite puts on the cluster.
 - The **Morphe** and **MicroG-RE** developers, whose work
