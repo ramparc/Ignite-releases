@@ -198,7 +198,9 @@ Ignite picks one for Google Maps by itself:
   itself when CarPlay's route ends.
 - **Two routes at once** (CarPlay and Google Maps): the cluster follows the app on the big
   screen. Bring CarPlay to the front and the cluster shows CarPlay's route; open Google Maps
-  and it shows Google's again. The home screen or any other app in front changes nothing.
+  and it shows Google's again. The home screen or any other app in front changes nothing. On
+  cars with a HUD, the head-up display follows too: CarPlay's turns while CarPlay is in front,
+  Google's when Google Maps is.
 - **No free slot:** Ignite waits and puts Google Maps on as soon as a slot frees up.
 - **Route ended:** on cars with BYD maps, the car closes the cluster's map view when a route
   ends. Ignite opens it again at once, so Google Maps stays on the cluster between routes (or,
@@ -222,6 +224,8 @@ drive, the way BYD's CarPlay does:
 - **The next turn**: its arrow, the distance to it (counting down as you drive) and the road.
 - **At the start of a route**, before the first turn, the distance to the destination.
 - **Ignite off** or **the route ends**: the HUD clears.
+- **Two routes at once** (CarPlay and Google Maps): the HUD shows the route of the app in front
+  on the big screen, the same as the cluster (with Google Maps on the cluster switched on).
 
 Switch it on or off with **HUD navigation** on the [Maps](#maps) tab. Cars without a HUD show
 it as **N/A** on the System tab. Road names go only to the HUD, never into Ignite's log.
