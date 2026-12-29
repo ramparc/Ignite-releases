@@ -34,6 +34,7 @@ car's Update button checks here. The source code is private.
 - [New in 2.6](#new-in-26)
 - [What it does](#what-it-does)
 - [The home-screen bar](#the-home-screen-bar)
+- [The Ignite key: tap and hold](#the-ignite-key-tap-and-hold)
 - [On the instrument cluster](#on-the-instrument-cluster)
 - [On the head-up display](#on-the-head-up-display)
 - [The tabs](#the-tabs): [Sunshade](#sunshade) · [Climate](#climate) · [Seats](#seats) ·
@@ -92,7 +93,7 @@ front). Hold and drag anywhere on it to move it. Switch it on, and choose what's
 [Home Screen](#home-screen) tab.
 
 - **The Ignite key** (Ignite's own icon, on the left): **tap it to turn Ignite on or off**;
-  **hold it to open Ignite** (in under a second, even right after switching apps). A green dot
+  **hold it to open Ignite** (see [The Ignite key](#the-ignite-key-tap-and-hold)). A green dot
   means Ignite is on.
 - **Actions** (the lightning bolt, on the right): your one-tap car controls.
 - **Search Google Maps**: tap and type right on the bar. **Enter** shows Google's list of
@@ -124,6 +125,21 @@ side, and **DRL off in P** switches that Car Tweak on or off.
 
 <p align="center">
   <img src="screens/home-screen-bar-actions.webp" width="760" alt="The bar with Actions open: close sunshade, A/C, Split Screen, DRL off in P, seat fan, drive home">
+</p>
+
+## The Ignite key: tap and hold
+
+The key on the left of the home-screen bar is Ignite's own switch:
+
+- **Tap: Ignite off.** Everything Ignite does stops and the car's own settings take over. Only
+  the dimmed key stays on the bar, with a red dot.
+- **Tap again: Ignite on.** The bar unfolds and everything you set in Ignite runs at once, as
+  at car start.
+- **Hold for about half a second: Ignite opens**, in under a second, even right after you've
+  switched apps.
+
+<p align="center">
+  <img src="screens/ignite-key-tap-hold.webp" width="760" alt="The Ignite key: tap to turn Ignite off, tap again to turn it on, hold to open Ignite">
 </p>
 
 **Ignite off.** One tap on the Ignite key hands everything back to the car: Google Maps and
