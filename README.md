@@ -37,6 +37,7 @@ car's Update button checks here. The source code is private.
 - [The Ignite key: tap and hold](#the-ignite-key-tap-and-hold)
 - [On the instrument cluster](#on-the-instrument-cluster)
 - [On the head-up display](#on-the-head-up-display)
+- [Service mode](#service-mode)
 - [The tabs](#the-tabs): [Sunshade](#sunshade) · [Climate](#climate) · [Seats](#seats) ·
   [Maps](#maps) · [Trips](#trips) · [Hotspot](#hotspot) · [Home Screen](#home-screen) ·
   [System](#system)
@@ -60,8 +61,11 @@ car's Update button checks here. The source code is private.
   **Off** clears them.
 - **What Ignite does on this car now** (System tab): every function with ON, OFF or N/A at a
   glance, and the same list in every log report.
+- **Service mode** (System tab): for a service visit, your chosen apps and Ignite disappear from
+  the car's screens; tap Auto-rotate 6 times to bring them back. See [Service mode](#service-mode).
 - **Steadier screens:** the song card stays after a car restart, Google Maps goes on only when
-  the navigation view is open, and the home-screen bar hides the moment another app opens.
+  the navigation view is open, and the home-screen bar hides the moment another app opens. The
+  sunshade's handle is thicker and easier to grab.
 
 Every change is in the [release notes](../../releases).
 
@@ -81,6 +85,7 @@ Every change is in the [release notes](../../releases).
 | 🔑 **Ignite key** | One tap turns everything Ignite does on or off, so the car's own settings take over; hold it to open Ignite. |
 | ⚡ **Actions** | Up to 20 one-tap actions in your own order, from "close the sunshade" to "Split Screen" and "drive home". |
 | 🛠️ **Car Tweaks** | Speed-limit change tone off, over-limit warning off, and the daytime running lights off while parked in P. |
+| 🧰 **Service mode** | For a service visit: the apps you choose and Ignite disappear from the car's screens; Auto-rotate tapped 6 times brings them back. |
 | 🩺 **Report a problem** | Ignite tests itself and the car, shows what looks wrong, and sends the logs to its developer with a report ID. |
 
 Ignite acts only when something changes (the car switching on, a set time arriving, someone
@@ -230,6 +235,65 @@ drive, the way BYD's CarPlay does:
 Switch it on or off with **HUD navigation** on the [Maps](#maps) tab. Cars without a HUD show
 it as **N/A** on the System tab. Road names go only to the HUD, never into Ignite's log.
 
+## Service mode
+
+For a service visit: the apps you choose, and Ignite itself, disappear from the car's screens,
+and the car goes back to its own settings.
+
+<p align="center">
+  <img src="screens/service-mode-steps.webp" width="900" alt="Service mode in six steps: Start, the screen restarts, hidden; tap Auto-rotate 6 times, the screen restarts, back">
+</p>
+
+1. **System tab → Service mode → Choose apps:** tick the apps to hide. Only apps you installed
+   are listed; the car's own apps always stay.
+
+   <p align="center">
+     <img src="screens/service-mode-card.webp" width="640" alt="The Service mode card at the bottom of the System tab">
+   </p>
+
+2. **Start Service mode → Start.** Ignite switches the apps off (they keep their data and
+   settings), hides its own icon, the home-screen bar and its notification, takes Google Maps
+   off the cluster and hands everything back to the car. **The car's screen then restarts once**
+   (about a minute), because BYD's app drawer only rereads its list of apps when the screen
+   starts up. Service mode stays on through car restarts. The dialog says all this before you
+   start:
+
+   <p align="center">
+     <img src="screens/service-mode-start.webp" width="640" alt="The Start Service mode dialog, with the way back highlighted">
+   </p>
+
+3. **To bring everything back:** open the car's swipe-down panel and **tap Auto-rotate 6 times,
+   about half a second apart**. The car's screen does nothing with that button, so nobody
+   notices. Ignite switches the apps back on, **the screen restarts once more**, and **"Ignite
+   is on again"** pops up.
+
+Good to know:
+
+- **Take a photo of your app drawer first.** BYD's app drawer forgets where apps were (and
+  folders made of them) while they're hidden, and adds them back at the end.
+- **Shortcuts you pinned to BYD's home screen stay.** Remove them with Edit first if you want
+  them gone.
+- **Wireless debugging stays on**, so there's always a backup (see below).
+- The apps are hidden from the screens, not removed: **Settings › Apps** still lists them.
+
+### If the knock doesn't work
+
+In a shell app on the car (such as atvTools), run this; it does exactly what the knock does
+(apps back, then the screen restarts):
+
+```
+am start-foreground-service -n io.github.ramparc.ignite/.StartService --es action service_end
+```
+
+If even that does nothing, bring things back by hand, one line at a time, then restart the screen:
+
+```
+pm list packages -d
+pm enable <each package listed that you hid>
+pm enable io.github.ramparc.ignite/.MainActivity
+svc power reboot
+```
+
 ## The tabs
 
 At the top of every tab: the **status** of the last car start (what Ignite set), and the
@@ -372,6 +436,7 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
   never off while the car can drive).
 - **Updates** — shows when a newer version is out; **Install** puts it on the car.
 - **Log** — the newest lines of Ignite's log, the hotspot log, or **Problems only**.
+- **Service mode** — at the bottom: see [Service mode](#service-mode).
 
 ## Install and first setup
 
