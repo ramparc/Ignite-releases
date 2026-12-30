@@ -31,7 +31,7 @@ car's Update button checks here. The source code is private.
 
 ## Contents
 
-- [New in 2.6](#new-in-26)
+- [New in 2.7.0](#new-in-270)
 - [What it does](#what-it-does)
 - [The home-screen bar](#the-home-screen-bar)
 - [The Ignite key: tap and hold](#the-ignite-key-tap-and-hold)
@@ -47,7 +47,16 @@ car's Update button checks here. The source code is private.
 - [Privacy](#privacy)
 - [Thanks](#thanks)
 
-## New in 2.6
+## New in 2.7.0
+
+- **Dual stays the way you chose.** Setting the temperature makes the car switch Dual on by
+  itself, so Ignite now sets Dual last and checks that it stays. With **Keep**, a choice made on
+  the car's own A/C screen stays as it is.
+- **A temperature that's already right isn't sent again,** so the car has nothing to react to.
+- **The home-screen bar hides over BYD's car settings** (the car button at the bottom), which
+  doesn't tell Android it has opened.
+
+### Added in 2.6
 
 - **Car Tweaks** (System tab): **Speed-limit change tone off** and **Over-limit warning off**
   (the car turns them back on at every start; Ignite switches them off again), and **DRL off in
@@ -317,7 +326,8 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
 
 - **Day** and **Evening**, each with its own times, **A/C On or Off**, temperature
   (**−/+**, 17–33 °C), **fan speed** (1–7, or **Keep** to leave the fan as the car has it) and
-  **Dual** (On: driver and passenger temperatures apart, Off: one temperature, or Keep).
+  **Dual** (On: driver and passenger temperatures apart, Off: one temperature, or **Keep** to
+  leave it as you set it on the car's A/C screen).
   The one in use now is marked **NOW**.
 - **Now** — what the car reports: outside temperature, A/C, set temperature and fan.
 - Set at car start, and when Day or Evening begins while you drive.
