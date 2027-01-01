@@ -249,32 +249,84 @@ sitting down). If you change something by hand, it stays that way until the next
 
 ## Driver seat memory
 
-For two people who share the car, on Sealion 7s whose driver's seat has memory. Ignite finds out
-by itself: when the car's seat reports where it is and the car offers its memory to apps, the
-Seats tab gets a **Seat memory** card and Actions gets the two drivers. On cars without seat
-memory (like the Dynamic), nothing changes.
+For two people who share the car, on Sealion 7s whose driver's seat has memory. Ignite uses the
+car's **own** seat memory (the car keeps two positions, memory 1 and memory 2): you set the seat
+with the car's switches, Ignite asks the car to remember it, and later asks the car to go back to
+it. **The car moves the seat itself; Ignite never drives the seat motors.**
+
+**Which cars.** Ignite finds out by itself, when it starts, when its screen opens and at every
+car start: if the car's seat reports where it is and the car offers its memory to apps, the Seats
+tab gets a **Seat memory** card and Actions gets the two drivers. On cars without seat memory
+(like the Dynamic), nothing changes: the Seats tab is only the seat ventilation, as before.
 
 <p align="center">
   <img src="screens/tab-seats-memory.webp" width="760" alt="The Seats tab with the Seat memory card: Maria driving, Juan saved">
 </p>
 
-**Setting it up (parked, in P):**
+### The Seat memory card (Seats tab)
+
+| On the card | What it does |
+|---|---|
+| **Person 1 / Person 2** | One tile each. Person 1 uses the car's memory 1, Person 2 memory 2. |
+| **Letter and name ✎** | Tap the name or the letter to type a name of your own (up to 20 letters) and pick one of six colours. The letter is the name's first letter. |
+| **Saved 31 Dec · memory 1** | When this person last saved their seat. *Not saved yet* until they do. |
+| **Forward / back, Height, Backrest** | The seat as it was when saved, in the car's own numbers. |
+| **DRIVING** and a blue edge | The person who drove last: whose seat is set at car start. |
+| **Save my seat** | Saves the seat as it is now as this person's seat (the car's memory). Nothing moves. Ignite asks first. |
+| **Use this seat** | Asks the car to move the seat to this person's saved position. Ignite asks first. Greyed out until the person has saved a seat. |
+| **Seat is set** | Shown instead of *Use this seat* for the person driving. |
+| **At car start: Last driver / Off** | **Last driver** (the default): at every car start, the last driver's seat is set once the car's own seat move after switch-on has finished. **Off**: Ignite leaves the seat alone at car start. |
+
+### Setting it up (parked, in P)
 
 1. Sit in the seat and set it with the car's own seat switches.
-2. On the **Seats** tab, tap **Save my seat** on **Person 1**. Nothing moves: the car keeps the
-   seat as its memory 1 (Person 2 is memory 2).
-3. Tap the name (the ✎) to type your own name and pick a colour.
+2. On the **Seats** tab, tap **Save my seat** on **Person 1**, then **Save**.
+3. Tap the name to type your own name and pick a colour.
 4. The other driver does the same on **Person 2**.
 
-**Using it:**
+Saving again (after changing the seat with the car's switches) replaces that person's seat.
 
-- **Use this seat** (Seats tab) or a tap on the other driver in **Actions** asks the car to move
-  the seat there. The car moves it itself; Ignite never drives the seat motors. Only in P,
-  standing still, and never while the seat is already moving. Ignite asks first on the Seats tab.
-- **At car start: Last driver** (the default) sets the seat of whoever drove last, once the
-  car's own seat move after switch-on has finished. **Off** leaves the seat alone.
-- The person driving has a blue ring and **Driving**; their button says **Seat is set**.
+### Switching drivers
 
+- **From the home-screen bar:** tap **Actions**. The two drivers are at the top of the list: the
+  one driving shows **● Driving**, the other **Tap to switch**. Tap the other person and the car
+  moves the seat to their position (**Moving the seat…**, then a short message).
+- **From the Seats tab:** **Use this seat** on that person.
+- Whoever was set last becomes the **Driving** person, and their seat is the one set at the next
+  car start.
+
+<p align="center">
+  <img src="screens/home-screen-bar-actions.webp" width="640" alt="Actions with the two drivers at the top">
+</p>
+
+### At car start
+
+With **Last driver** on, after you switch the car on Ignite:
+
+1. waits for the car's own seat move after switch-on (many cars move the seat back into place by
+   themselves) to finish and the seat to stand still for 3 s, or 30 s if the seat doesn't move;
+2. checks the car is in **P**;
+3. asks the car to move the seat to the last driver's saved position. If the seat is already
+   there, nothing moves.
+
+### Safety
+
+- The seat moves only in **P**, standing still, and never while it's already moving.
+- Ignite only asks the car to go to its memory 1 or 2; the car moves the seat with its own
+  safety checks. Ignite never sends the seat motors a direction or a position.
+- Between two moves there are at least 2 s.
+- If the car leaves P while the seat moves, the log says so.
+- Switching drivers from Actions needs no confirmation (it's one tap, in P). The Seats tab asks
+  before saving or moving.
+- Make sure nothing and no one is behind or under the seat before you switch drivers.
+
+### If it doesn't work
+
+- **No Seat memory card:** switch the car on, open Ignite and wait about 20 s. If it still doesn't
+  show, the car's seat doesn't offer its memory to apps. Send a report (System tab).
+- **"The seat moves only in P":** shift to P and try again.
+- **"The car didn't move the seat":** save the seat again and try once more; if it still doesn't
+  move, send a report.
 
 ## The Ignite key: tap and hold
 
