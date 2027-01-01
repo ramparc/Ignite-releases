@@ -48,7 +48,7 @@ car's Update button checks here. The source code is private.
 <td width="50%" valign="top"><a href="#what-it-does"><img src="screens/tab-climate.webp" width="100%" alt="The Climate tab"></a><br><b><a href="#what-it-does">Every car start, your way</a></b><br>Sunshade, A/C, seat fans, your phone's hotspot and your apps, set the moment you switch on.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="#easy-entry--exit"><img src="screens/seat-memory-card.webp" width="100%" alt="The Easy entry and exit card"></a><br><b><a href="#easy-entry--exit">Easy entry &amp; exit</a></b><br>Open the driver's door and the seat moves back; close it and it returns to your driving seat (cars with seat memory).</td>
+<td width="50%" valign="top"><a href="#easy-entry--exit"><img src="screens/seat-memory-card.webp" width="100%" alt="The Easy entry and exit card"></a><br><b><a href="#easy-entry--exit">Easy entry &amp; exit</a></b><br>Open the driver's door and the seat moves back; close it and it returns to your driving seat (cars with seat memory). Best with the car's auto power on and off at unlock and lock.</td>
 <td width="50%" valign="top"><a href="#the-ignite-key-tap-and-hold"><img src="screens/ignite-key-tap-hold.webp" width="100%" alt="The Ignite key: tap and hold"></a><br><b><a href="#the-ignite-key-tap-and-hold">The Ignite key</a></b><br>One tap turns everything Ignite does off or on; hold it to open Ignite.</td>
 </tr>
 </table>
@@ -252,6 +252,12 @@ seat comes back to your driving position**. Made for cars that switch on when un
 locked, where the car's own Easy entry (which works only when the car switches off) never gets a
 chance to help.
 
+> **Tip: works best with the car's automatic power on and off.** Switch on the car's own setting
+> that powers the car on when you unlock it and off when you lock it. Then the car is already on
+> when you open the door to get in, so the seat is ready for you, and the whole routine runs by
+> itself: unlock, open the door, get in, close the door (your driving seat), drive, park in P, open
+> the door (the seat moves back), get out, lock.
+
 Ignite uses the car's **own** seat memory: memory 1 is your **driving seat**, memory 2 your
 **entry & exit seat** (the seat pushed back). You set each one with the car's seat switches and
 save it; Ignite then asks the car to go to one or the other. **The car moves the seat itself;
@@ -293,8 +299,9 @@ With the car on and in **P**:
 3. If the door opens or closes again while the seat is still moving, the seat finishes that move
    and then follows the door.
 
-The car moves the seat at its own speed (about 6 to 10 s, depending on how far apart the two seats
-are). Ignite watches the **left front door** on left-hand-drive cars and the **right front door**
+The car moves the seat at its own speed: on a tester's Sealion 7, an entry & exit seat 10 steps
+back took about **3 s each way**, and each move ended within one step of the saved seat. The less
+the seat moves, the quicker it is. Ignite watches the **left front door** on left-hand-drive cars and the **right front door**
 on right-hand-drive cars (India, UK, Australia, Japan, Thailand, Malaysia and other left-traffic
 countries), so a passenger's door never moves the driver's seat.
 
@@ -641,7 +648,12 @@ svc power reboot
 - **Easy entry & exit** (cars with seat memory): the driver's seat moves back when the
   driver's door opens and returns to your driving seat when it closes, with the car on and in P,
   using the car's own seat memory. Set up once in 3 steps on the Seats tab. Ignite finds out by
-  itself whether the car has seat memory; on cars without it, nothing changes.
+  itself whether the car has seat memory; on cars without it, nothing changes. Tested on a
+  Sealion 7 in the Philippines: about 3 s each way. Works best with the car's own automatic
+  power on at unlock and off at lock.
+- **3.0.4:** the Seats tab shows the setup steps in full on the car's screen and scrolls as one
+  page with the Seat memory card; a memory 2 saved before 3.0.3 isn't taken as the entry & exit
+  seat.
 - **The tabs match:** the same card edge everywhere, small capital card titles with icons, the
   same on/off switch (Climate's A/C too) and one blue Apply button, lined up with the switches.
 
