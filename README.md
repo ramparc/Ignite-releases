@@ -30,7 +30,7 @@ car's Update button checks here. The source code is private.
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download Ignite</b></a> ·
   <a href="#quick-start-from-install-to-your-first-drive">Quick start</a> ·
-  <b>New in 3.0:</b> <a href="#new-in-30">a new home-screen bar and easy entry &amp; exit</a>
+  <b>New in 3.0 and 3.1:</b> <a href="#new-in-30">a new home-screen bar, easy entry &amp; exit, and the trunk from Actions</a>
 </p>
 
 > Not affiliated with, endorsed by, or supported by BYD. Use at your own risk, and set it up
@@ -115,6 +115,13 @@ Tap **Actions** for your one-tap actions, in the order you picked them on the Ho
 (more than three go in two columns). The list opens right under the bar, in the bar's style,
 and Actions gets a thin blue outline while it's open. **Split Screen** opens your two apps
 side by side, and **DRL off in P** switches that Car Tweak on or off.
+
+**Trunk** (cars with a power tailgate, new in 3.1): one tap opens the trunk when it's closed,
+closes it when it's open, and stops it while it moves; a stopped trunk goes the other way on the
+next tap, like the car's own trunk button. Only with the car on and in P, and the car's own
+pinch guard stays in charge. The list stays open after Trunk, and the row shows what the trunk is
+doing as it happens ("Opening 45%", "Stopped at 38%", "Closed"), so the stop tap is right there.
+Tested on a Sealion 7: it starts moving about 0.3 s after the tap and stops within about a second.
 
 <p align="center">
   <img src="screens/home-screen-bar-actions.webp" width="700" alt="Actions open in the Dark style: your actions and Collapse the bar">
@@ -656,6 +663,8 @@ svc power reboot
 - **3.0.4:** the Seats tab shows the setup steps in full on the car's screen and scrolls as one
   page with the Seat memory card; a memory 2 saved before 3.0.3 isn't taken as the entry & exit
   seat.
+- **3.1:** the **Trunk** action (open, close and stop from Actions, with its live status), the
+  page of the tab you open always shows under its tab button, and a tidier app.
 - **3.0.5 to 3.0.8:** a new app icon and a sharp Ignite key on the bar (deeper gold on Light and
   Glass); on Glass the key square, search field and music buttons are smoked glass so white icons
   stay readable on any wallpaper; the folded square keeps your style; the bar folds and opens
