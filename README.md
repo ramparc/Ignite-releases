@@ -14,8 +14,8 @@
 
 Ignite is an app for the **BYD Sealion 7**'s own screen (DiLink, Android 11). Every time the
 car switches on, it sets the sunshade, the A/C and the ventilated seats your way, joins your
-phone's hotspot, opens your apps, sets the driver's seat for whoever drove last (on cars with
-seat memory), and puts Google Maps and the song you're playing on the instrument cluster. Then
+phone's hotspot, opens your apps, moves the driver's seat back when you open the door and
+forward again when you close it (on cars with seat memory), and puts Google Maps and the song you're playing on the instrument cluster. Then
 it stays out of the way: a small bar on the home screen, in the car's own style, gives you
 search, your apps, what's playing and one-tap car actions. One tap on the Ignite key turns all
 of it off and hands the car back to its own settings; another tap brings it all back.
@@ -30,7 +30,7 @@ car's Update button checks here. The source code is private.
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download Ignite</b></a> ·
   <a href="#quick-start-from-install-to-your-first-drive">Quick start</a> ·
-  <b>New in 3.0:</b> <a href="#new-in-30">a new home-screen bar and driver seat memory</a>
+  <b>New in 3.0:</b> <a href="#new-in-30">a new home-screen bar and easy entry &amp; exit</a>
 </p>
 
 > Not affiliated with, endorsed by, or supported by BYD. Use at your own risk, and set it up
@@ -48,7 +48,7 @@ car's Update button checks here. The source code is private.
 <td width="50%" valign="top"><a href="#what-it-does"><img src="screens/tab-climate.webp" width="100%" alt="The Climate tab"></a><br><b><a href="#what-it-does">Every car start, your way</a></b><br>Sunshade, A/C, seat fans, your phone's hotspot and your apps, set the moment you switch on.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="#driver-seat-memory"><img src="screens/seat-memory-card.webp" width="100%" alt="The Seat memory card"></a><br><b><a href="#driver-seat-memory">Driver seat memory</a></b><br>Two drivers, one tap: the car moves the seat to whoever is driving (cars with seat memory).</td>
+<td width="50%" valign="top"><a href="#easy-entry--exit"><img src="screens/seat-memory-card.webp" width="100%" alt="The Easy entry and exit card"></a><br><b><a href="#easy-entry--exit">Easy entry &amp; exit</a></b><br>Open the driver's door and the seat moves back; close it and it returns to your driving seat (cars with seat memory).</td>
 <td width="50%" valign="top"><a href="#the-ignite-key-tap-and-hold"><img src="screens/ignite-key-tap-hold.webp" width="100%" alt="The Ignite key: tap and hold"></a><br><b><a href="#the-ignite-key-tap-and-hold">The Ignite key</a></b><br>One tap turns everything Ignite does off or on; hold it to open Ignite.</td>
 </tr>
 </table>
@@ -62,7 +62,7 @@ car's Update button checks here. The source code is private.
 - [On the instrument cluster](#on-the-instrument-cluster): Google Maps and your song
 - [On the head-up display](#on-the-head-up-display)
 - [What it does](#what-it-does): every car start, your way
-- [Driver seat memory](#driver-seat-memory)
+- [Easy entry & exit](#easy-entry--exit): the driver's seat follows the door
 - [The Ignite key: tap and hold](#the-ignite-key-tap-and-hold)
 - [Quick start: from install to your first drive](#quick-start-from-install-to-your-first-drive)
 - [The tabs](#the-tabs): [Sunshade](#sunshade) · [Climate](#climate) · [Seats](#seats) ·
@@ -115,15 +115,12 @@ Tap **Actions** for your one-tap actions, in the order you picked them on the Ho
 and Actions gets a thin blue outline while it's open. **Split Screen** opens your two apps
 side by side, and **DRL off in P** switches that Car Tweak on or off.
 
-On cars with seat memory the two drivers come first: the one driving is marked, and a tap on
-the other one sets their seat (only in P). See [Driver seat memory](#driver-seat-memory).
-
 <p align="center">
-  <img src="screens/home-screen-bar-actions.webp" width="700" alt="Actions open in the Dark style: the two drivers, your actions and Collapse the bar">
+  <img src="screens/home-screen-bar-actions.webp" width="700" alt="Actions open in the Dark style: your actions and Collapse the bar">
 </p>
 
 <p align="center">
-  <img src="screens/home-screen-bar-actions-glass.webp" width="700" alt="Actions open in the Glass style on a car without seat memory">
+  <img src="screens/home-screen-bar-actions-glass.webp" width="700" alt="Actions open in the Glass style">
 </p>
 
 ### Collapse the bar
@@ -231,7 +228,7 @@ Every time the car switches on, Ignite sets it up your way; the rest of the time
 |---|---|
 | ☀️ **Sunshade** | Open between your times (to the amount you choose), closed the rest of the time. |
 | ❄️ **Climate** | A Day and an Evening setting: A/C on or off, temperature, fan speed and Dual. |
-| 💺 **Seats** | Driver and co-driver seat ventilation by time of day; co-driver only when someone sits there. On cars with seat memory: two drivers' seats, set for the last driver at car start or from Actions. |
+| 💺 **Seats** | Driver and co-driver seat ventilation by time of day; co-driver only when someone sits there. On cars with seat memory: easy entry & exit, the seat moves back when the driver's door opens and returns when it closes. |
 | 🗺️ **Maps** | Google Maps' own map on the instrument cluster, in the small box or full screen, the way CarPlay does it, and shared with CarPlay and BYD maps: the cluster follows the app on screen. |
 | 🧭 **Head-up display** | On cars with a HUD: Google Maps' next turn, the distance to it and the road, the way CarPlay does it. |
 | 🎵 **Music** | What's playing (YouTube Music or any music app) on the home-screen bar with play and skip buttons, and on the cluster's music card. |
@@ -239,7 +236,7 @@ Every time the car switches on, Ignite sets it up your way; the rest of the time
 | 📶 **Hotspot** | Keeps the car on your phone's hotspot: joins at every start, rejoins fast after a drop. |
 | 🏠 **Home screen** | A bar with the Ignite key, Google Maps search, the outside temperature, five apps, what's playing and Actions, in Light, Dark or Glass (or Auto) and the size you pick, and it folds into the Ignite square when you want the screen; your apps open at car start (one full screen, or two side by side). |
 | 🔑 **Ignite key** | One tap turns everything Ignite does on or off, so the car's own settings take over; hold it to open Ignite. |
-| ⚡ **Actions** | Up to 21 one-tap actions in your own order, from "close the sunshade" to "Split Screen", "drive home" and "Collapse the bar", plus the driver switch on cars with seat memory. |
+| ⚡ **Actions** | Up to 21 one-tap actions in your own order, from "close the sunshade" to "Split Screen", "drive home" and "Collapse the bar". |
 | 🛠️ **Car Tweaks** | Speed-limit change tone off, over-limit warning off, and the daytime running lights off while parked in P. |
 | 🧰 **Service mode** | For a service visit: the apps you choose and Ignite disappear from the car's screens; Auto-rotate tapped 6 times brings them back. |
 | 🩺 **Report a problem** | Ignite tests itself and the car, shows what looks wrong, and sends the logs to its developer with a report ID. |
@@ -247,86 +244,89 @@ Every time the car switches on, Ignite sets it up your way; the rest of the time
 Ignite acts only when something changes (the car switching on, a set time arriving, someone
 sitting down). If you change something by hand, it stays that way until the next change.
 
-## Driver seat memory
+## Easy entry & exit
 
-For two people who share the car, on Sealion 7s whose driver's seat has memory. Ignite uses the
-car's **own** seat memory (the car keeps two positions, memory 1 and memory 2): you set the seat
-with the car's switches, Ignite asks the car to remember it, and later asks the car to go back to
-it. **The car moves the seat itself; Ignite never drives the seat motors.**
+On Sealion 7s whose driver's seat has memory, the seat follows the driver's door while the car is
+on: **open the door and the seat moves back**, so it's easy to get in and out; **close it and the
+seat comes back to your driving position**. Made for cars that switch on when unlocked and off when
+locked, where the car's own Easy entry (which works only when the car switches off) never gets a
+chance to help.
 
-**Which cars.** Ignite finds out by itself, when it starts, when its screen opens and at every
-car start: if the car's seat reports where it is and the car offers its memory to apps, the Seats
-tab gets a **Seat memory** card and Actions gets the two drivers. On cars without seat memory
-(like the Dynamic), nothing changes: the Seats tab is only the seat ventilation, as before.
+Ignite uses the car's **own** seat memory: memory 1 is your **driving seat**, memory 2 your
+**entry & exit seat** (the seat pushed back). You set each one with the car's seat switches and
+save it; Ignite then asks the car to go to one or the other. **The car moves the seat itself;
+Ignite never drives the seat motors.**
+
+**Which cars.** Ignite finds out by itself, when it starts, when its screen opens and at every car
+start: if the car's seat reports where it is and the car offers its memory to apps, the Seats tab
+gets the **Seat memory: easy entry & exit** card. On cars without seat memory (like the Dynamic),
+nothing changes: the Seats tab is only the seat ventilation, as before.
+
+### Set it up: 3 steps (parked, in P)
 
 <p align="center">
-  <img src="screens/tab-seats-memory.webp" width="760" alt="The Seats tab with the Seat memory card: Maria driving, Juan saved">
+  <img src="screens/easy-exit-setup-card.webp" width="760" alt="The 3 setup steps: driving seat saved, entry and exit seat next, then the switch">
 </p>
 
-### The Seat memory card (Seats tab)
+1. **Your driving seat.** Sit and set the seat the way you drive, with the car's own seat
+   switches. Tap **Save driving seat**, then **Save**. Nothing moves; the car keeps it as memory 1.
+2. **Your entry & exit seat.** Move the seat **back** with the switches, just as far as you need to
+   get in and out easily (less distance makes every move quicker). Tap **Save entry & exit seat**,
+   then **Save**. The car keeps it as memory 2.
+3. **Turn it on.** Switch on **Easy entry & exit**. The switch stays grey until both seats are
+   saved.
+
+A done step shows a green tick and the date; the step you're on has a blue edge.
+
+### Every day
+
+<p align="center">
+  <img src="screens/tab-seats-memory.webp" width="760" alt="The Seats tab with the two saved seats and Easy entry and exit on">
+</p>
+
+With the car on and in **P**:
+
+1. **The driver's door opens:** within half a second, Ignite asks the car for the entry & exit
+   seat, and the seat moves back.
+2. **The door closes:** 1 second later, Ignite asks for your driving seat, and the seat comes
+   forward.
+3. If the door opens or closes again while the seat is still moving, the seat finishes that move
+   and then follows the door.
+
+The car moves the seat at its own speed (about 6 to 10 s, depending on how far apart the two seats
+are). Ignite watches the **left front door** on left-hand-drive cars and the **right front door**
+on right-hand-drive cars (India, UK, Australia, Japan, Thailand, Malaysia and other left-traffic
+countries), so a passenger's door never moves the driver's seat.
+
+### On the card
 
 | On the card | What it does |
 |---|---|
-| **Person 1 / Person 2** | One tile each. Person 1 uses the car's memory 1, Person 2 memory 2. |
-| **Letter and name ✎** | Tap the name or the letter to type a name of your own (up to 20 letters) and pick one of six colours. The letter is the name's first letter. |
-| **Saved 31 Dec · memory 1** | When this person last saved their seat. *Not saved yet* until they do. |
-| **Forward / back, Height, Backrest** | The seat as it was when saved, in the car's own numbers. |
-| **DRIVING** and a blue edge | The person who drove last: whose seat is set at car start. |
-| **Save my seat** | Saves the seat as it is now as this person's seat (the car's memory). Nothing moves. Ignite asks first. |
-| **Use this seat** | Asks the car to move the seat to this person's saved position. Ignite asks first. Greyed out until the person has saved a seat. |
-| **Seat is set** | Shown instead of *Use this seat* for the person driving. |
-| **At car start: Last driver / Off** | **Last driver** (the default): at every car start, the last driver's seat is set once the car's own seat move after switch-on has finished. **Off**: Ignite leaves the seat alone at car start. |
-
-### Setting it up (parked, in P)
-
-1. Sit in the seat and set it with the car's own seat switches.
-2. On the **Seats** tab, tap **Save my seat** on **Person 1**, then **Save**.
-3. Tap the name to type your own name and pick a colour.
-4. The other driver does the same on **Person 2**.
-
-Saving again (after changing the seat with the car's switches) replaces that person's seat.
-
-### Switching drivers
-
-- **From the home-screen bar:** tap **Actions**. The two drivers are at the top of the list: the
-  one driving shows **● Driving**, the other **Tap to switch**. Tap the other person and the car
-  moves the seat to their position (**Moving the seat…**, then a short message).
-- **From the Seats tab:** **Use this seat** on that person.
-- Whoever was set last becomes the **Driving** person, and their seat is the one set at the next
-  car start.
-
-<p align="center">
-  <img src="screens/home-screen-bar-actions.webp" width="640" alt="Actions with the two drivers at the top">
-</p>
-
-### At car start
-
-With **Last driver** on, after you switch the car on Ignite:
-
-1. waits for the car's own seat move after switch-on (many cars move the seat back into place by
-   themselves) to finish and the seat to stand still for 3 s, or 30 s if the seat doesn't move;
-2. checks the car is in **P**;
-3. asks the car to move the seat to the last driver's saved position. If the seat is already
-   there, nothing moves.
+| **Driving seat** (blue) / **Entry & exit seat** (amber) | Your two saved seats, with their forward / back, height and backrest in the car's own numbers, and the date you saved them. |
+| **NOW** and a blue edge | The seat the car is at now. |
+| **Save again** | Saves the seat as it is now into that slot. Set the seat with the car's switches first. Nothing moves. Ignite asks first. |
+| **Move here** / **Seat is set** | Moves the seat there now (Ignite asks first); *Seat is set* when it's already there. |
+| **Easy entry & exit** | The switch: on, the seat follows the driver's door; off, it stays where it is. |
+| **At car start: Driving seat / Off** | Only while Easy entry & exit is off: sets your driving seat when the car switches on, once the car's own seat move has finished (or 30 s with the seat still). |
 
 ### Safety
 
-- The seat moves only in **P**, standing still, and never while it's already moving.
-- Ignite only asks the car to go to its memory 1 or 2; the car moves the seat with its own
-  safety checks. Ignite never sends the seat motors a direction or a position.
-- Between two moves there are at least 2 s.
-- If the car leaves P while the seat moves, the log says so.
-- Switching drivers from Actions needs no confirmation (it's one tap, in P). The Seats tab asks
-  before saving or moving.
-- Make sure nothing and no one is behind or under the seat before you switch drivers.
+- The seat moves only in **P**, standing still, and never while it's already moving; at least 1 s
+  between two moves. Outside P, nothing moves.
+- Ignite only asks the car to go to its memory 1 or 2; the car moves the seat with its own safety
+  checks. Ignite never sends the seat motors a direction or a position.
+- Opening the door while you're sitting (at a toll, in P) also moves the seat back; it comes
+  forward again 1 s after the door closes.
+- Make sure nothing and no one is behind or under the seat, for example in the rear footwell.
 
 ### If it doesn't work
 
 - **No Seat memory card:** switch the car on, open Ignite and wait about 20 s. If it still doesn't
   show, the car's seat doesn't offer its memory to apps. Send a report (System tab).
-- **"The seat moves only in P":** shift to P and try again.
-- **"The car didn't move the seat":** save the seat again and try once more; if it still doesn't
-  move, send a report.
+- **The seat doesn't follow the door:** check the car is in P, **Easy entry & exit** is on and both
+  seats are saved. Then send a report with *easy exit* in the note.
+- **"The car didn't move the seat":** save that seat again and try **Move here**; if it still
+  doesn't move, send a report.
 
 ## The Ignite key: tap and hold
 
@@ -393,7 +393,7 @@ need. Climate and Seats work from the start with sensible defaults.
 - **Sunshade:** when it's open and how far.
 - **Climate:** a **Day** and an **Evening** setting: A/C on or off, temperature, fan and Dual.
 - **Seats:** seat ventilation by time of day. On cars with seat memory, set the seat with the
-  car's switches and tap **Save my seat** (see [Driver seat memory](#driver-seat-memory)).
+  car's switches and save it, then the entry & exit seat (see [Easy entry & exit](#easy-entry--exit)).
 - **Hotspot:** your phone's hotspot, joined at every start.
 
 Tap **Apply** on a tab to try it right away.
@@ -456,9 +456,9 @@ that tab right now; it says **Applied ✓** for a moment.
   empty.
 - The seat drawing shows the air flowing, gently for Low and stronger for High, and **Now**
   shows what the seat is doing.
-- **Seat memory** (cars with seat memory only): Person 1 and Person 2 with their saved seats,
-  **Save my seat**, **Use this seat** and **At car start: Last driver / Off**. See
-  [Driver seat memory](#driver-seat-memory).
+- **Seat memory: easy entry & exit** (cars with seat memory only): the 3-step setup, then your
+  driving seat and entry & exit seat, the **Easy entry & exit** switch and **At car start**. See
+  [Easy entry & exit](#easy-entry--exit).
 
 ### Maps
 
@@ -545,7 +545,7 @@ that tab right now; it says **Applied ✓** for a moment.
   chimes off · DRL off in P on or off · Split Screen (opens the Split screen pair
   from the Apps card side by side) · open Ignite · collapse the bar. Tap them in the order you want them: each gets a number, and that's their
   order in the list. Tap one again to take it out. **Collapse the bar** is one of them too (on
-  at first, at the end). On cars with seat memory the two drivers are always at the top.
+  at first, at the end).
 
 ### System
 
@@ -638,10 +638,10 @@ svc power reboot
   (three yellow dots, then a green dot when everything is ready); Actions has a gold bolt.
 - **Collapse the bar:** fold it into the Ignite square while Ignite keeps running; tap the
   square to bring the full bar back (it also comes back by itself at every car start).
-- **Driver seat memory for two people** (cars with seat memory): names and colours of your own,
-  Save my seat and Use this seat on the Seats tab, switch drivers from Actions on the bar, and
-  the last driver's seat set at car start. Ignite finds out by itself whether the car has seat
-  memory; on cars without it, nothing changes.
+- **Easy entry & exit** (cars with seat memory): the driver's seat moves back when the
+  driver's door opens and returns to your driving seat when it closes, with the car on and in P,
+  using the car's own seat memory. Set up once in 3 steps on the Seats tab. Ignite finds out by
+  itself whether the car has seat memory; on cars without it, nothing changes.
 - **The tabs match:** the same card edge everywhere, small capital card titles with icons, the
   same on/off switch (Climate's A/C too) and one blue Apply button, lined up with the switches.
 
