@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screens/icon.webp" width="120" alt="Ignite app icon">
+  <img src="screens/icon.png" width="120" alt="Ignite app icon">
 </p>
 
 <h1 align="center">Ignite</h1>
@@ -14,13 +14,14 @@
 
 Ignite is an app for the **BYD Sealion 7**'s own screen (DiLink, Android 11). Every time the
 car switches on, it sets the sunshade, the A/C and the ventilated seats your way, joins your
-phone's hotspot, opens your apps, and puts Google Maps and the song you're playing on the
-instrument cluster. Then it stays out of the way: a small bar on the home screen gives you
+phone's hotspot, opens your apps, sets the driver's seat for whoever drove last (on cars with
+seat memory), and puts Google Maps and the song you're playing on the instrument cluster. Then
+it stays out of the way: a small bar on the home screen, in the car's own style, gives you
 search, your apps, what's playing and one-tap car actions. One tap on the Ignite key turns all
 of it off and hands the car back to its own settings; another tap brings it all back.
 
 <p align="center">
-  <img src="screens/home-screen-bar.webp" width="760" alt="The home-screen bar">
+  <img src="screens/home-screen-bar.webp" width="760" alt="The home-screen bar in the Light style">
 </p>
 
 This page holds the signed app builds (**[download the latest](../../releases/latest)**); the
@@ -31,52 +32,107 @@ car's Update button checks here. The source code is private.
 
 ## Contents
 
-- [New in 2.7.0](#new-in-270)
+- [New in 3.0](#new-in-30)
+- [Quick start: from install to your first drive](#quick-start-from-install-to-your-first-drive)
 - [What it does](#what-it-does)
-- [The home-screen bar](#the-home-screen-bar)
+- [The home-screen bar](#the-home-screen-bar): [styles](#styles-and-size) ·
+  [Actions](#actions) · [Collapse](#collapse-the-bar) · [music](#now-playing) ·
+  [search](#search-google-maps)
 - [The Ignite key: tap and hold](#the-ignite-key-tap-and-hold)
+- [Driver seat memory](#driver-seat-memory)
 - [On the instrument cluster](#on-the-instrument-cluster)
 - [On the head-up display](#on-the-head-up-display)
 - [Service mode](#service-mode)
 - [The tabs](#the-tabs): [Sunshade](#sunshade) · [Climate](#climate) · [Seats](#seats) ·
   [Maps](#maps) · [Trips](#trips) · [Hotspot](#hotspot) · [Home Screen](#home-screen) ·
   [System](#system)
-- [Install and first setup](#install-and-first-setup)
 - [Something not working?](#something-not-working)
 - [Updates](#updates)
 - [Privacy](#privacy)
 - [Thanks](#thanks)
 
-## New in 2.7.0
+## New in 3.0
 
-- **Dual stays the way you chose.** Setting the temperature makes the car switch Dual on by
-  itself, so Ignite now sets Dual last and checks that it stays. With **Keep**, a choice made on
-  the car's own A/C screen stays as it is.
-- **A temperature that's already right isn't sent again,** so the car has nothing to react to.
-- **The home-screen bar hides over BYD's car settings** (the car button at the bottom), which
-  doesn't tell Android it has opened.
+<p align="center">
+  <img src="screens/home-screen-bar-styles.webp" width="760" alt="The bar in its three styles: Light, Dark and Glass">
+</p>
 
-### Added in 2.6
+- **A new home-screen bar in the car's own style:** calm cards with no glow, in **Light**,
+  **Dark** or **Glass** (see-through), or **Auto**, which follows the car's day and night. The
+  size setting stays.
+- **Ignite and Actions are rounded squares.** The Ignite key shows the start-up on its dial
+  (three yellow dots, then a green dot when everything is ready); Actions has a gold bolt.
+- **Collapse the bar:** fold it into the Ignite square while Ignite keeps running; tap the
+  square to bring the full bar back (it also comes back by itself at every car start).
+- **Driver seat memory for two people** (cars with seat memory): names and colours of your own,
+  Save my seat and Use this seat on the Seats tab, switch drivers from Actions on the bar, and
+  the last driver's seat set at car start. Ignite finds out by itself whether the car has seat
+  memory; on cars without it, nothing changes.
+- **The tabs match:** the same card edge everywhere, small capital card titles with icons, the
+  same on/off switch (Climate's A/C too) and one blue Apply button, lined up with the switches.
 
-- **Car Tweaks** (System tab): **Speed-limit change tone off** and **Over-limit warning off**
-  (the car turns them back on at every start; Ignite switches them off again), and **DRL off in
-  P**: the daytime running lights go off 2 s after you shift to P and come back on the moment
-  you leave P.
-- **Google Maps on the head-up display:** on cars with a HUD, the next turn, the distance to it
-  and the road while a route runs, and the distance to the destination until the first turn.
-- **Actions in your order:** tap them on the Home Screen tab in the order you want; each gets
-  a number. New actions: **Split Screen** (your two apps side by side) and **DRL off in P**.
-- **One app and Split screen** are separate choices at car start, so switching keeps both;
-  **Off** clears them.
-- **What Ignite does on this car now** (System tab): every function with ON, OFF or N/A at a
-  glance, and the same list in every log report.
-- **Service mode** (System tab): for a service visit, your chosen apps and Ignite disappear from
-  the car's screens; tap Auto-rotate 6 times to bring them back. See [Service mode](#service-mode).
-- **Steadier screens:** the song card stays after a car restart, Google Maps goes on only when
-  the navigation view is open, and the home-screen bar hides the moment another app opens. The
-  sunshade's handle is thicker and easier to grab.
+<details>
+<summary>Earlier: 2.7 and 2.6</summary>
+
+- **2.7:** Dual stays the way you chose (Ignite sets it last and checks it stays; **Keep**
+  leaves the car's own choice); a temperature that's already right isn't sent again; the bar
+  hides over BYD's car settings.
+- **2.6:** Car Tweaks (speed-limit tone off, over-limit warning off, DRL off in P); Google Maps
+  on the head-up display; Actions in your own order with Split Screen and DRL off in P; One app
+  and Split screen as separate choices; *What Ignite does on this car now*; Service mode.
+
+</details>
 
 Every change is in the [release notes](../../releases).
+
+## Quick start: from install to your first drive
+
+About five minutes, parked. You need a BYD Sealion 7 (Android 11) with **wireless debugging
+(ADB, port 5555)** on in the car's developer settings. For Google Maps on the cluster, install
+**Maps Car** with the
+[Google Maps Automotive patches](https://github.com/fangkampanat/google-maps-automotive-patches)
+first (see [Maps](#maps)).
+
+**1. Install.** Download **Ignite-x.y.apk** from [Releases](../../releases/latest) and install it
+on the head unit (with an APK installer app, or `adb install Ignite-x.y.apk`). Open **Ignite**
+and allow the **run in background** prompt. Each release lists its SHA-256, so you can check
+the download.
+
+**2. Grant access (once).** On the **System** tab tap **Grant access**. The car asks
+**"Allow USB debugging?"**: tick **Always allow** and tap **Allow**. **Car connection**,
+**Background helper** and **Wireless debugging** turn green.
+
+<p align="center">
+  <img src="screens/tab-system.webp" width="640" alt="The System tab: car connection, helper and debugging all green">
+</p>
+
+**3. Set the car the way you like it.** Each tab works on its own; skip the ones you don't
+need. Climate and Seats work from the start with sensible defaults.
+
+- **Sunshade:** when it's open and how far.
+- **Climate:** a **Day** and an **Evening** setting: A/C on or off, temperature, fan and Dual.
+- **Seats:** seat ventilation by time of day. On cars with seat memory, set the seat with the
+  car's switches and tap **Save my seat** (see [Driver seat memory](#driver-seat-memory)).
+- **Hotspot:** your phone's hotspot, joined at every start.
+
+Tap **Apply** on a tab to try it right away.
+
+**4. Switch on the home-screen bar.** On the **Home Screen** tab switch on **Show the bar on
+the home screen** (tap **Allow it** if asked), then pick its **Size** and **Bar style**
+(Auto, Light, Dark or Glass), **Choose apps** (up to five), your Home and Work addresses, and
+the **Actions** you want, in your order.
+
+<p align="center">
+  <img src="screens/tab-home-screen.webp" width="640" alt="The Home Screen tab: apps at car start, and the bar's size, style, apps and places">
+</p>
+
+**5. Try it.** Go to the car's home screen. Tap **Actions** to see your one-tap controls; tap
+the **Ignite key** to switch Ignite off and again to switch it on, which runs the whole start-up
+(the dots on the key light up, then the green dot). Then switch the car off and on: that's
+all it takes from now on.
+
+**6. Drag the bar** anywhere you like: hold it and move it. **Move the bar back** on the Home
+Screen tab puts it back at the top.
 
 ## What it does
 
@@ -84,15 +140,15 @@ Every change is in the [release notes](../../releases).
 |---|---|
 | ☀️ **Sunshade** | Open between your times (to the amount you choose), closed the rest of the time. |
 | ❄️ **Climate** | A Day and an Evening setting: A/C on or off, temperature, fan speed and Dual. |
-| 💺 **Seats** | Driver and co-driver seat ventilation by time of day; co-driver only when someone sits there. |
+| 💺 **Seats** | Driver and co-driver seat ventilation by time of day; co-driver only when someone sits there. On cars with seat memory: two drivers' seats, set for the last driver at car start or from Actions. |
 | 🗺️ **Maps** | Google Maps' own map on the instrument cluster, in the small box or full screen, the way CarPlay does it, and shared with CarPlay and BYD maps: the cluster follows the app on screen. |
 | 🧭 **Head-up display** | On cars with a HUD: Google Maps' next turn, the distance to it and the road, the way CarPlay does it. |
 | 🎵 **Music** | What's playing (YouTube Music or any music app) on the home-screen bar with play and skip buttons, and on the cluster's music card. |
 | 📈 **Trips** | Every drive and charge logged by itself: kWh per 100 km, cost in your own currency (45 to pick from), in km or miles (or as the car shows), AC or DC, and what a fuel car would have cost (km/l, L/100 km or mpg). |
 | 📶 **Hotspot** | Keeps the car on your phone's hotspot: joins at every start, rejoins fast after a drop. |
-| 🏠 **Home screen** | A bar with the Ignite key, Google Maps search, the outside temperature, five apps, what's playing and Actions, in the size and see-through you pick; your apps open at car start (one full screen, or two side by side). |
+| 🏠 **Home screen** | A bar with the Ignite key, Google Maps search, the outside temperature, five apps, what's playing and Actions, in Light, Dark or Glass (or Auto) and the size you pick, and it folds into the Ignite square when you want the screen; your apps open at car start (one full screen, or two side by side). |
 | 🔑 **Ignite key** | One tap turns everything Ignite does on or off, so the car's own settings take over; hold it to open Ignite. |
-| ⚡ **Actions** | Up to 20 one-tap actions in your own order, from "close the sunshade" to "Split Screen" and "drive home". |
+| ⚡ **Actions** | Up to 20 one-tap actions in your own order, from "close the sunshade" to "Split Screen" and "drive home", plus the driver switch and Collapse the bar. |
 | 🛠️ **Car Tweaks** | Speed-limit change tone off, over-limit warning off, and the daytime running lights off while parked in P. |
 | 🧰 **Service mode** | For a service visit: the apps you choose and Ignite disappear from the car's screens; Auto-rotate tapped 6 times brings them back. |
 | 🩺 **Report a problem** | Ignite tests itself and the car, shows what looks wrong, and sends the logs to its developer with a report ID. |
@@ -102,43 +158,83 @@ sitting down). If you change something by hand, it stays that way until the next
 
 ## The home-screen bar
 
-A widget card that floats on the car's home screen only (it hides when another app is in
-front). Hold and drag anywhere on it to move it. Switch it on, and choose what's in it, on the
+A card that floats on the car's home screen only (it hides when another app is in front).
+Hold and drag anywhere on it to move it. Switch it on, and choose what's in it, on the
 [Home Screen](#home-screen) tab.
 
-- **The Ignite key** (Ignite's own icon, on the left): **tap it to turn Ignite on or off**;
-  **hold it to open Ignite** (see [The Ignite key](#the-ignite-key-tap-and-hold)). A green dot
-  means Ignite is on.
-- **Actions** (the lightning bolt, on the right): your one-tap car controls.
-- **Search Google Maps**: tap and type right on the bar. **Enter** shows Google's list of
-  matches, **Go** navigates to the top one, and Home, Work and your recent places drop down
-  for one tap. **×** or Back closes it.
-- **The outside temperature**, from the car, in the search box.
+<p align="center">
+  <img src="screens/home-screen-bar.webp" width="760" alt="The home-screen bar: Ignite key, search with the temperature, apps, Actions">
+</p>
+
+- **The Ignite key** (left): **tap it to turn Ignite on or off**; **hold it to open Ignite**
+  (see [The Ignite key](#the-ignite-key-tap-and-hold)). The green dot means Ignite is on and
+  ready.
+- **Actions** (the gold bolt, right): your one-tap car controls.
+- **Search Google Maps** with **the outside temperature** from the car.
 - **Up to five apps** with their own icons, and **+** to choose them.
-- **Now playing**: while music plays (YouTube Music or any other music app), the song, artist,
-  cover and ⏮ ⏯ ⏭ show under the apps. Tap the song to open the app. The row folds away 3
-  minutes after a pause.
-- **Your size and look** (Home Screen tab): **Size** 70%, 80%, 90% or 100%, and
-  **See-through** Off, 20%, 40% or 60%, so the wallpaper shows through the bar's card.
+- **Now playing** under the apps while music plays.
+
+### Styles and size
+
+Pick the **Bar style** on the Home Screen tab:
+
+- **Light**: a light card with dark text, like the car's own menus by day.
+- **Dark**: a dark card with light text, like the car's menus at night.
+- **Glass**: see-through, so your wallpaper shows through the bar.
+- **Auto** (the default): Light by day and Dark at night, following the car's screen.
+
+**Size** 70%, 80%, 90% or 100% shrinks the whole bar, and its Actions list with it.
 
 <p align="center">
-  <img src="screens/home-screen-bar-looks.webp" width="760" alt="The bar at full size, and at 80% with 40% see-through over a wallpaper">
+  <img src="screens/home-screen-bar-styles.webp" width="760" alt="Light, Dark and Glass">
 </p>
+
+### Actions
+
+Tap **Actions** for your one-tap actions, in the order you picked them on the Home Screen tab
+(more than three go in two columns). The list opens right under the bar, in the bar's style,
+and Actions gets a thin blue outline while it's open. **Split Screen** opens your two apps
+side by side, and **DRL off in P** switches that Car Tweak on or off.
+
+On cars with seat memory the two drivers come first: the one driving is marked, and a tap on
+the other one sets their seat (only in P). See [Driver seat memory](#driver-seat-memory).
+
+<p align="center">
+  <img src="screens/home-screen-bar-actions.webp" width="700" alt="Actions open in the Dark style: the two drivers, your actions and Collapse the bar">
+</p>
+
+<p align="center">
+  <img src="screens/home-screen-bar-actions-glass.webp" width="700" alt="Actions open in the Glass style on a car without seat memory">
+</p>
+
+### Collapse the bar
+
+**Collapse the bar**, always at the end of Actions, folds the bar into the Ignite square
+while Ignite keeps running (the dot stays green). Tap the square and the full bar comes back
+in the same place and size. At every car start the full bar is back by itself.
+
+<p align="center">
+  <img src="screens/home-screen-bar-collapse.webp" width="900" alt="Collapse the bar: from the full bar to the Ignite square and back">
+</p>
+
+### Now playing
+
+While music plays (YouTube Music or any other music app), the cover, song, artist, progress
+and ⏮ ⏯ ⏭ show under the apps. Tap the song to open the app. The row folds away 3 minutes
+after a pause. Switch it off on the Home Screen tab (**Now playing on the bar**).
 
 <p align="center">
   <img src="screens/home-screen-bar-music.webp" width="760" alt="The bar with Now playing: cover, song, artist and play controls">
 </p>
 
+### Search Google Maps
+
+Tap the search and type right on the bar. **Enter** shows Google's list of matches, **Go**
+navigates to the top one, and **Home**, **Work** and your recent places drop down for one tap.
+**×** or Back closes it.
+
 <p align="center">
   <img src="screens/home-screen-bar-typing.webp" width="760" alt="Typing in the bar: Home, Work and recent places drop down">
-</p>
-
-**Actions.** Tap Actions for your one-tap actions, in the order you picked them on the Home
-Screen tab (up to six in one column, more in two). **Split Screen** opens your two apps side by
-side, and **DRL off in P** switches that Car Tweak on or off.
-
-<p align="center">
-  <img src="screens/home-screen-bar-actions.webp" width="760" alt="The bar with Actions open: close sunshade, A/C, Split Screen, DRL off in P, seat fan, drive home">
 </p>
 
 ## The Ignite key: tap and hold
@@ -168,15 +264,45 @@ and at car start a short message reminds you that Ignite is off. The background 
 so nothing needs setting up again.
 
 <p align="center">
-  <img src="screens/home-screen-bar-off.webp" width="760" alt="Ignite off: only the dimmed Ignite key shows">
+  <img src="screens/home-screen-bar-off.webp" width="300" alt="Ignite off: the grey key with a red dot; folded: the key with a green dot">
 </p>
 
-**At car start** the three dots on the key light up one by one as Ignite works through its
-steps (hotspot, sunshade, climate, seats, apps), then the key glows green for a few seconds.
+**At car start** the three dots on the key's dial light up yellow one by one as Ignite works
+through its steps (hotspot, sunshade, climate, seats, apps), and the dot on the right turns
+green once everything is ready, and stays green.
 
 <p align="center">
-  <img src="screens/ignite-key-start.webp" width="760" alt="The Ignite key's dots during car start">
+  <img src="screens/ignite-key-start.webp" width="600" alt="The Ignite key's dots during car start, then the green dot">
 </p>
+
+## Driver seat memory
+
+For two people who share the car, on Sealion 7s whose driver's seat has memory. Ignite finds out
+by itself: when the car's seat reports where it is and the car offers its memory to apps, the
+Seats tab gets a **Seat memory** card and Actions gets the two drivers. On cars without seat
+memory (like the Dynamic), nothing changes.
+
+<p align="center">
+  <img src="screens/tab-seats-memory.webp" width="760" alt="The Seats tab with the Seat memory card: Maria driving, Juan saved">
+</p>
+
+**Setting it up (parked, in P):**
+
+1. Sit in the seat and set it with the car's own seat switches.
+2. On the **Seats** tab, tap **Save my seat** on **Person 1**. Nothing moves: the car keeps the
+   seat as its memory 1 (Person 2 is memory 2).
+3. Tap the name (the ✎) to type your own name and pick a colour.
+4. The other driver does the same on **Person 2**.
+
+**Using it:**
+
+- **Use this seat** (Seats tab) or a tap on the other driver in **Actions** asks the car to move
+  the seat there. The car moves it itself; Ignite never drives the seat motors. Only in P,
+  standing still, and never while the seat is already moving. Ignite asks first on the Seats tab.
+- **At car start: Last driver** (the default) sets the seat of whoever drove last, once the
+  car's own seat move after switch-on has finished. **Off** leaves the seat alone.
+- The person driving has a blue ring and **Driving**; their button says **Seat is set**.
+
 
 ## On the instrument cluster
 
@@ -305,8 +431,9 @@ svc power reboot
 
 ## The tabs
 
-At the top of every tab: the **status** of the last car start (what Ignite set), and the
-tabs. Most tabs have an **Apply** button that applies just that tab right now.
+At the top of every tab: the **status** of the last car start (what Ignite set), the
+**Ignite on** switch, and the tabs. Most tabs have a blue **Apply** button that applies just
+that tab right now; it says **Applied ✓** for a moment.
 
 ### Sunshade
 
@@ -324,7 +451,7 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
 
 ![Climate tab](screens/tab-climate.webp)
 
-- **Day** and **Evening**, each with its own times, **A/C On or Off**, temperature
+- **Day** and **Evening**, each with its own times, an **A/C** on/off switch, temperature
   (**−/+**, 17–33 °C), **fan speed** (1–7, or **Keep** to leave the fan as the car has it) and
   **Dual** (On: driver and passenger temperatures apart, Off: one temperature, or **Keep** to
   leave it as you set it on the car's A/C screen).
@@ -343,6 +470,9 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
   empty.
 - The seat drawing shows the air flowing, gently for Low and stronger for High, and **Now**
   shows what the seat is doing.
+- **Seat memory** (cars with seat memory only): Person 1 and Person 2 with their saved seats,
+  **Save my seat**, **Use this seat** and **At car start: Last driver / Off**. See
+  [Driver seat memory](#driver-seat-memory).
 
 ### Maps
 
@@ -410,8 +540,9 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
   (one of the pair or a third one), and switching between them keeps both. **Off** clears them all.
   Nothing opens if CarPlay or Android Auto is already on the screen.
 - **Home-screen bar** — switch it on (**Allow it** if Android still needs to permit it),
-  **Choose apps** (up to five), your **Home and Work addresses** for one-tap places, and
-  **Move the bar back** to its first spot.
+  its **Size** and **Bar style** (Auto, Light, Dark or Glass), **Choose apps** (up to five),
+  your **Home and Work addresses** for one-tap places, and **Move the bar back** to its first
+  spot.
 
 ![Home Screen tab: Music and the actions](screens/tab-home-screen-ignite-key.webp)
 
@@ -427,7 +558,8 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
   the route · map on the cluster · drive home or to work · join the phone hotspot · speed
   chimes off · DRL off in P on or off · Split Screen (opens the Split screen pair
   from the Apps card side by side) · open Ignite. Tap them in the order you want them: each gets a number, and that's their
-  order in the list. Tap one again to take it out.
+  order in the list. Tap one again to take it out. **Collapse the bar** is always at the end of
+  the list, and on cars with seat memory the two drivers are always at the top.
 
 ### System
 
@@ -447,24 +579,6 @@ tabs. Most tabs have an **Apply** button that applies just that tab right now.
 - **Updates** — shows when a newer version is out; **Install** puts it on the car.
 - **Log** — the newest lines of Ignite's log, the hotspot log, or **Problems only**.
 - **Service mode** — at the bottom: see [Service mode](#service-mode).
-
-## Install and first setup
-
-You need a BYD Sealion 7 (Android 11) with **wireless debugging (ADB, port 5555)** on in the
-car's developer settings. For Google Maps on the cluster, install **Maps Car** with the
-[Google Maps Automotive patches](https://github.com/fangkampanat/google-maps-automotive-patches) first (see [Maps](#maps)).
-
-1. Download **Ignite-x.y.apk** from [Releases](../../releases/latest) and install it on the
-   head unit (with an APK installer app, or `adb install Ignite-x.y.apk`).
-2. Open **Ignite** and allow the **run in background** prompt.
-3. On the **System** tab tap **Grant access**. The car asks **"Allow USB debugging?"**: tick
-   **Always allow** and tap **Allow**. **Car connection**, **Background helper** and
-   **Wireless debugging** turn green.
-4. Set up the tabs you want. Climate and Seats work from the start with sensible defaults.
-5. Tap the **Ignite key** off and on again to try the whole start-up, then switch the car off
-   and on.
-
-Each release lists its SHA-256, so you can check the download.
 
 ## Something not working?
 
