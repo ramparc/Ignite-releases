@@ -99,7 +99,8 @@ Pick the **Bar style** on the Home Screen tab:
 
 - **Light**: a light card with dark text, like the car's own menus by day.
 - **Dark**: a dark card with light text, like the car's menus at night.
-- **Glass**: see-through, so your wallpaper shows through the bar.
+- **Glass**: see-through, so your wallpaper shows through the bar; its buttons are smoked glass, so
+  the icons stay easy to read on any wallpaper.
 - **Auto** (the default): Light by day and Dark at night, following the car's screen.
 
 **Size** 70%, 80%, 90% or 100% shrinks the whole bar, and its Actions list with it.
@@ -655,6 +656,12 @@ svc power reboot
 - **3.0.4:** the Seats tab shows the setup steps in full on the car's screen and scrolls as one
   page with the Seat memory card; a memory 2 saved before 3.0.3 isn't taken as the entry & exit
   seat.
+- **3.0.5 to 3.0.8:** a new app icon and a sharp Ignite key on the bar (deeper gold on Light and
+  Glass); on Glass the key square, search field and music buttons are smoked glass so white icons
+  stay readable on any wallpaper; the folded square keeps your style; the bar folds and opens
+  without a jump; holding the key opens Ignite at once; the System tab shows **N/A** for the
+  head-up display and seat memory on cars without them; and when the car restarts Ignite in the
+  middle of a car start, the start-up runs again.
 - **The tabs match:** the same card edge everywhere, small capital card titles with icons, the
   same on/off switch (Climate's A/C too) and one blue Apply button, lined up with the switches.
 
