@@ -48,7 +48,7 @@ car's Update button checks here. The source code is private.
 <td width="50%" valign="top"><a href="#what-it-does"><img src="screens/tab-climate.webp" width="100%" alt="The Climate tab"></a><br><b><a href="#what-it-does">Every car start, your way</a></b><br>Sunshade, A/C, seat fans, your phone's hotspot and your apps, set the moment you switch on.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="#easy-entry--exit"><img src="screens/seat-memory-card.webp" width="100%" alt="The Easy entry and exit card"></a><br><b><a href="#easy-entry--exit">Easy entry &amp; exit</a></b><br>Open the driver's door and the seat moves back; close it and it returns to your driving seat (cars with seat memory). Best with the car's auto power on and off at unlock and lock.</td>
+<td width="50%" valign="top"><a href="#easy-entry--exit"><img src="screens/seat-memory-card.webp" width="100%" alt="The Easy entry and exit card"></a><br><b><a href="#easy-entry--exit">Easy entry &amp; exit</a></b><br>Open the driver's door and the seat moves back; close it and it returns to your driving seat (cars with seat memory). Best with the car's Auto Power On and Auto Power Off (Vehicle → Locks).</td>
 <td width="50%" valign="top"><a href="#the-ignite-key-tap-and-hold"><img src="screens/ignite-key-tap-hold.webp" width="100%" alt="The Ignite key: tap and hold"></a><br><b><a href="#the-ignite-key-tap-and-hold">The Ignite key</a></b><br>One tap turns everything Ignite does off or on; hold it to open Ignite.</td>
 </tr>
 </table>
@@ -252,8 +252,9 @@ seat comes back to your driving position**. Made for cars that switch on when un
 locked, where the car's own Easy entry (which works only when the car switches off) never gets a
 chance to help.
 
-> **Tip: works best with the car's automatic power on and off.** Switch on the car's own setting
-> that powers the car on when you unlock it and off when you lock it. Then the car is already on
+> **Tip: works best with the car's automatic power on and off.** In the car's settings, go to
+> **Vehicle → Locks** and switch on **Auto Power On** and **Auto Power Off**: the car powers on
+> when you unlock it and off when you lock it. Then the car is already on
 > when you open the door to get in, so the seat is ready for you, and the whole routine runs by
 > itself: unlock, open the door, get in, close the door (your driving seat), drive, park in P, open
 > the door (the seat moves back), get out, lock.
@@ -649,8 +650,8 @@ svc power reboot
   driver's door opens and returns to your driving seat when it closes, with the car on and in P,
   using the car's own seat memory. Set up once in 3 steps on the Seats tab. Ignite finds out by
   itself whether the car has seat memory; on cars without it, nothing changes. Tested on a
-  Sealion 7 in the Philippines: about 3 s each way. Works best with the car's own automatic
-  power on at unlock and off at lock.
+  Sealion 7 in the Philippines: about 3 s each way. Works best with the car's own **Auto Power
+  On** and **Auto Power Off** (car settings, Vehicle → Locks).
 - **3.0.4:** the Seats tab shows the setup steps in full on the car's screen and scrolls as one
   page with the Seat memory card; a memory 2 saved before 3.0.3 isn't taken as the entry & exit
   seat.
